@@ -1,0 +1,1 @@
+ ::Clients::EsClient.create_index('demo_index')
